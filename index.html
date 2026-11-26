@@ -346,13 +346,16 @@
     .hero-sits a:first-child { padding-left: 0; border-left: 0; }
   }
   @media (min-width: 1100px) {
-    .sit { flex: 0 1 calc((100% - 40px) / 3); }
     .sit-pic h3 { font-size: 1.2rem; }
     .epi-grid { grid-template-columns: repeat(3, 1fr); }
     .epi:last-child { grid-column: auto; }
   }
   @media (min-width: 1240px) {
     .f-scam { flex-direction: row; }
+    .sit { flex: 0 1 calc((100% - 60px) / 4); }
+    .sit-body { padding: 18px 18px 20px; }
+    .sit .btn { padding-left: 12px; padding-right: 12px; font-size: 13.5px; }
+    .sit .btn .ic { display: none; }
   }
   @media (min-width: 761px) and (max-height: 760px) {
     .hero { padding-top: 240px; }
@@ -427,9 +430,9 @@
     <div class="wrap hero-main">
       <div class="hero-copy">
         <p class="seal rv"><svg class="ic" aria-hidden="true"><use href="#ic-map-pin"/></svg><span>Imóveis em São Paulo capital</span><span class="seal-sep" aria-hidden="true">·</span><span class="seal-b">Atendimento a proprietários e locadores</span></p>
-        <h1 class="rv" style="--d:.05s">Aluguel em atraso? <em>Entenda se cabe uma ação de despejo</em> no seu caso.</h1>
+        <h1 class="rv" style="--d:.05s">Aluguel em atraso? <em>Entenda seus direitos sobre despejo e cobrança de aluguéis.</em></h1>
         <div class="hero-row rv" style="--d:.12s">
-          <p class="lead">Orientação jurídica para proprietários e locadores de imóveis em São Paulo capital. O escritório <strong>Heitor Estanislau do Amaral Advocacia</strong> analisa o contrato de locação e o histórico de pagamentos e explica <strong>documentos, custos e próximos passos</strong>.</p>
+          <p class="lead">Orientação jurídica para proprietários e locadores de imóveis em São Paulo capital que precisam <strong>cobrar aluguéis atrasados</strong> ou <strong>retomar seu imóvel</strong>.</p>
           <div id="heroCta">
             <a class="btn btn--block wa-link" data-cta="hero" href="https://wa.me/5511999704063?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20entender%20se%20cabe%20uma%20a%C3%A7%C3%A3o%20de%20despejo%20por%20falta%20de%20pagamento%20no%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Falar com um advogado especialista</a>
           </div>
@@ -491,6 +494,18 @@
             <a class="btn btn--wine btn--block wa-link" data-cta="situacao-retomar" href="https://wa.me/5511999704063?text=Ol%C3%A1%21%20Vim%20pelo%20site.%20Quero%20entender%20como%20retomar%20a%20posse%20do%20meu%20im%C3%B3vel%20com%20aluguel%20em%20atraso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Falar com um advogado especialista</a>
           </div>
         </article>
+        <article class="sit rv" id="cobrar" style="--d:.15s">
+          <div class="sit-pic"><img src="assets/situacao-cobrar.jpg" alt="Apartamento vazio com piso de madeira e porta de sacada" width="800" height="560" loading="lazy" decoding="async"><h3>Você quer receber os aluguéis atrasados</h3></div>
+          <div class="sit-body">
+            <p>O inquilino está devendo aluguéis ou já deixou o imóvel sem quitar a dívida.</p>
+            <ul class="sit-list">
+              <li><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg>Cobrança de valores em atraso</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg>Inquilino saiu sem quitar a dívida</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg>Dúvidas sobre as medidas jurídicas disponíveis</li>
+            </ul>
+            <a class="btn btn--wine btn--block wa-link" data-cta="situacao-cobrar" href="https://wa.me/5511999704063?text=Ol%C3%A1%21%20Vim%20pelo%20site.%20Quero%20entender%20como%20cobrar%20os%20alugu%C3%A9is%20atrasados%20do%20meu%20im%C3%B3vel." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Falar com um advogado especialista</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -550,7 +565,7 @@
         <li><span class="ana-ic"><svg class="ic" aria-hidden="true"><use href="#ic-file-text"/></svg></span><h3>O contrato de locação</h3><p>O que foi assinado e quais condições se aplicam à sua situação.</p></li>
         <li><span class="ana-ic"><svg class="ic" aria-hidden="true"><use href="#ic-calendar-check"/></svg></span><h3>O histórico de pagamentos</h3><p>Quais aluguéis foram pagos e há quanto tempo o atraso acontece.</p></li>
         <li><span class="ana-ic"><svg class="ic" aria-hidden="true"><use href="#ic-receipt"/></svg></span><h3>Documentos, custos e etapas</h3><p>O que reunir, quanto vai custar e quais são os próximos passos.</p></li>
-        <li><span class="ana-ic"><svg class="ic" aria-hidden="true"><use href="#ic-seal-check"/></svg></span><h3>Representação no processo <span class="tag">Quando cabível</span></h3><p>Se a ação de despejo por falta de pagamento for cabível, o mesmo escritório representa o locador.</p></li>
+        <li><span class="ana-ic"><svg class="ic" aria-hidden="true"><use href="#ic-seal-check"/></svg></span><h3>Representação jurídica</h3><p>Quando cabível, o escritório representa o locador em ações de despejo por falta de pagamento e cobrança de aluguéis atrasados.</p></li>
       </ul>
       <div class="sec-cta rv">
         <a class="btn btn--wine wa-link" data-cta="analise" href="https://wa.me/5511999704063?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20entender%20se%20cabe%20uma%20a%C3%A7%C3%A3o%20de%20despejo%20por%20falta%20de%20pagamento%20no%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Falar com um advogado especialista</a>
@@ -566,7 +581,7 @@
         <div class="rv" style="--d:.08s">
           <p class="kicker">Quem conduz o seu caso</p>
           <h2 class="who-name">Heitor Estanislau do Amaral</h2>
-          <p class="who-bio">Advogado com atuação em Direito Civil, Direito Empresarial, Contratos e Propriedade Intelectual. Neste atendimento, orienta proprietários e locadores de imóveis em São Paulo capital com aluguel em atraso, do primeiro contato pelo WhatsApp à condução da ação de despejo, quando cabível.</p>
+          <p class="who-bio">Advogado com atuação em Direito Civil, Direito Empresarial, Contratos e Propriedade Intelectual. Neste atendimento, orienta proprietários e locadores de imóveis em São Paulo capital com aluguel em atraso, do primeiro contato pelo WhatsApp à condução de ações de despejo por falta de pagamento e de cobrança de aluguéis atrasados, quando cabível.</p>
           <div class="who-cta">
             <a class="btn btn--wine wa-link" data-cta="advogado" href="https://wa.me/5511999704063?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20entender%20se%20cabe%20uma%20a%C3%A7%C3%A3o%20de%20despejo%20por%20falta%20de%20pagamento%20no%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Falar com um advogado especialista</a>
           </div>
@@ -642,6 +657,18 @@
           <p class="faq-a">Essa é uma das primeiras questões avaliadas no atendimento. O escritório analisa o contrato e o histórico de pagamentos para indicar as medidas aplicáveis ao seu caso.</p>
         </details>
         <details>
+          <summary>Posso cobrar os aluguéis atrasados sem pedir o despejo?<span class="plus"><svg class="ic" aria-hidden="true"><use href="#ic-plus-bold"/></svg></span></summary>
+          <p class="faq-a">Sim. Dependendo da situação, é possível cobrar os valores atrasados sem solicitar a desocupação do imóvel.</p>
+        </details>
+        <details>
+          <summary>O inquilino saiu do imóvel sem pagar. Ainda posso cobrar a dívida?<span class="plus"><svg class="ic" aria-hidden="true"><use href="#ic-plus-bold"/></svg></span></summary>
+          <p class="faq-a">A cobrança pode ser realizada mesmo após a saída do inquilino, conforme as particularidades do caso.</p>
+        </details>
+        <details>
+          <summary>Posso solicitar o despejo e a cobrança dos aluguéis no mesmo processo?<span class="plus"><svg class="ic" aria-hidden="true"><use href="#ic-plus-bold"/></svg></span></summary>
+          <p class="faq-a">Sim, quando atendidos os requisitos legais.</p>
+        </details>
+        <details>
           <summary>Quais documentos preciso reunir? E se faltar algum comprovante?<span class="plus"><svg class="ic" aria-hidden="true"><use href="#ic-plus-bold"/></svg></span></summary>
           <p class="faq-a">O ponto de partida é o contrato de locação e o histórico de pagamentos. Envie o que você tiver: no atendimento, o escritório orienta quais documentos reunir para o seu caso.</p>
         </details>
@@ -670,8 +697,8 @@
     <div class="wrap final-in">
       <div class="final-copy rv">
         <p class="kicker">Próximo passo</p>
-        <h2>Entenda se cabe uma <em>ação de despejo</em> no seu caso</h2>
-        <p>Responda quatro perguntas rápidas. As respostas vão junto na mensagem do WhatsApp, e o advogado já começa a conversa sabendo da sua situação.</p>
+        <h2>Entenda quais <em>medidas jurídicas</em> se aplicam ao seu caso.</h2>
+        <p>Responda cinco perguntas rápidas. As respostas vão junto na mensagem do WhatsApp, e o advogado já começa a conversa sabendo da sua situação.</p>
       </div>
       <form class="quiz rv" id="quizForm" style="--d:.08s" onsubmit="return false">
         <p class="quiz-title">Perguntas rápidas</p>
@@ -704,6 +731,14 @@
             <label class="opt"><input type="radio" name="contrato" value="Sim"><span>Sim</span></label>
             <label class="opt"><input type="radio" name="contrato" value="Não"><span>Não</span></label>
             <label class="opt"><input type="radio" name="contrato" value="Não sei"><span>Não sei</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span>5.</span> Qual é a sua principal necessidade?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="necessidade" value="Cobrar os aluguéis atrasados"><span>Cobrar os aluguéis atrasados</span></label>
+            <label class="opt"><input type="radio" name="necessidade" value="Retomar o imóvel"><span>Retomar o imóvel</span></label>
+            <label class="opt"><input type="radio" name="necessidade" value="Retomar o imóvel e cobrar os valores atrasados"><span>Retomar o imóvel e cobrar os valores atrasados</span></label>
           </div>
         </fieldset>
         <div class="sec-cta">
@@ -768,6 +803,7 @@
     if (f.get('local')) parts.push('Imóvel em: ' + f.get('local'));
     if (f.get('atraso')) parts.push('Aluguel em atraso há: ' + f.get('atraso'));
     if (f.get('contrato')) parts.push('Tenho o contrato de locação: ' + f.get('contrato'));
+    if (f.get('necessidade')) parts.push('Principal necessidade: ' + f.get('necessidade'));
     var msg = 'Olá! Vim pelo site e quero entender se cabe uma ação de despejo por falta de pagamento no meu caso.' + (parts.length ? ' ' + parts.join('. ') + '.' : '');
     quizBtn.href = WA + encodeURIComponent(msg);
   }
